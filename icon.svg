@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4CC2E8" />
+      <stop offset="100%" stop-color="#2299C9" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9BE03B" />
+      <stop offset="100%" stop-color="#69B31C" />
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFAC33" />
+      <stop offset="100%" stop-color="#EB7A0E" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <!-- Subtle Memphis accents -->
+  <circle cx="92" cy="96" r="14" fill="#FFD400" opacity="0.9" />
+  <circle cx="424" cy="416" r="12" fill="#FFFFFF" opacity="0.65" />
+  <polygon points="416,82 442,118 396,122" fill="#FF6B9D" opacity="0.85" />
+  <rect x="74" y="392" width="32" height="10" rx="5" transform="rotate(-25 90 397)" fill="#8B5CF6" opacity="0.85" />
+  <!-- Back Orange Card Token -->
+  <g transform="translate(304 282) rotate(11)">
+    <rect x="-108" y="-128" width="216" height="256" rx="34" fill="#0B2538" opacity="0.22" transform="translate(6 12)" />
+    <rect x="-108" y="-128" width="216" height="256" rx="34" fill="url(#orangeGrad)" stroke="#FFFFFF" stroke-width="14" />
+    <circle cx="0" cy="-10" r="50" fill="#FFFFFF" opacity="0.22" />
+    <path d="M-24 -34 L24 14 M24 -34 L-24 14" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" />
+  </g>
+  <!-- Front Green Card Token (Winner) -->
+  <g transform="translate(216 244) rotate(-8)">
+    <rect x="-112" y="-134" width="224" height="268" rx="36" fill="#0B2538" opacity="0.26" transform="translate(8 14)" />
+    <rect x="-112" y="-134" width="224" height="268" rx="36" fill="url(#greenGrad)" stroke="#FFFFFF" stroke-width="14" />
+    <circle cx="0" cy="-4" r="64" fill="#FFFFFF" opacity="0.22" />
+    <!-- Bold victory check -->
+    <path d="M-38 -2 L-10 28 L44 -34" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Small yellow crown -->
+    <path d="M-34 -74 L-20 -98 L0 -80 L20 -98 L34 -74 Z" fill="#FFD400" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+  </g>
+</svg>

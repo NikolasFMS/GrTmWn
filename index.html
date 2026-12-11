@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Зелёный — Цвет Победы</title>
+    <meta
+      name="description"
+      content="Приложение для настольной игры «Зелёный — Цвет Победы» (Green Team Wins)."
+    />
+    <meta property="og:title" content="Зелёный — Цвет Победы" />
+    <meta
+      property="og:description"
+      content="Приложение для настольной игры «Зелёный — Цвет Победы» (Green Team Wins)."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#34B3E0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Зелёный" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('gtw_v1_settings');
+          var theme = 'system';
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.theme) theme = parsed.theme;
+          }
+          var isDark =
+            theme === 'dark' ||
+            (theme === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', isDark);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#0B1926' : '#34B3E0');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="overflow-hidden select-none antialiased">
+    <div id="root"></div>
+    <script defer src="./js/icons.js"></script>
+    <script defer src="./js/translations.js"></script>
+    <script defer src="./js/cards-data.js"></script>
+    <script defer src="./js/game-logic.js"></script>
+    <script defer src="./js/storage.js"></script>
+    <script defer src="./js/media.js"></script>
+    <script defer src="./js/pwa.js"></script>
+    <script defer src="./js/app.js"></script>
+  </body>
+</html>
